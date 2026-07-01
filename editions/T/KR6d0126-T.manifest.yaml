@@ -1,0 +1,80 @@
+canonical_identifier: bkk:krp/KR6d0126/T/v1
+canonical_location: https://kanripo.org/bkk/KR6d0126/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 妙法蓮華經憂波提舍
+  identifiers:
+    krp: KR6d0126
+    cbeta: T26n1519
+    cbeta_old_id: T26n1519
+    authorityid: CA0002233
+    json_key: T1519
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T26/T26n1519.xml
+    old_id: T26n1519
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0126_000-T.yaml, hash: 'sha256:77d0343d770755a8a180bad4866acfc65138aa34a5921eefd4bf1033ace7e36d'}
+  - {seq: 1, filename: KR6d0126_001-T.yaml, hash: 'sha256:0b755bb9e5af4484852bb30e8cb297d5867ff1d54ecbcfd45ca4594173a1ad31'}
+  - {seq: 2, filename: KR6d0126_002-T.yaml, hash: 'sha256:ec3c340575f7b68c69af085e94eee283808cfa4e213dad4b193a5b5a73127bad'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0126_000-T.markers.yaml, hash: 'sha256:c330c66a4404e9ca9cd31406eb4de3fdaecf9cb5685923bafe1f524d3788008d'}
+  - {seq: 1, role: markers, filename: assets/KR6d0126_001-T.markers.yaml, hash: 'sha256:18575d2f8db329009084ee31c1924c2ff21308dc0816f29c8f5ed93b8dc19f43'}
+  - {seq: 2, role: markers, filename: assets/KR6d0126_002-T.markers.yaml, hash: 'sha256:609432a3393a383c3541d3d17da778f1e68e22a0bc10063e217c8711bdff6aa1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0126_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5877
+  label: 妙法蓮華經憂波提舍卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0126_T_001-mulu-1
+    span:
+    - body
+    - 97
+    - 97
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0126_T_001-mulu-2
+    span:
+    - body
+    - 4758
+    - 4758
+  label: 2 方便品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0126_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6853
+  label: 妙法蓮華經憂波提舍卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0126_T_002-mulu-1
+    span:
+    - body
+    - 3390
+    - 3390
+  label: 3 譬喻品
+  type: mulu
+  level: 1
+hash: sha256:4b67ec853480ae04fd9b6c09b00556435e972a3bd7efc22ea7d85cb919dbb17e

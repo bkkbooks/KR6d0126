@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0126/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 妙法蓮華經憂波提舍
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T26/T26n1519.xml
+    old_id: T26n1519
+hash: sha256:77d0343d770755a8a180bad4866acfc65138aa34a5921eefd4bf1033ace7e36d
